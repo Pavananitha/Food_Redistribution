@@ -1,0 +1,187 @@
+--- Login attempt at 127.0.0.1 ---
+Email: peakrestaurant@peak.com
+User found: peakrestaurant@peak.com (ID: 12)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: False
+--- Login attempt at 127.0.0.1 ---
+Email: peakrestaurant@peak.com
+User found: peakrestaurant@peak.com (ID: 12)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: False
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peakrestaurant@peak.com
+User found: peakrestaurant@peak.com (ID: 12)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peakrestaurant@peak.com
+User found: peakrestaurant@peak.com (ID: 12)
+Password match: False
+--- Login attempt at 127.0.0.1 ---
+Email: peakrestaurant@peak.com
+User found: peakrestaurant@peak.com (ID: 12)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: 
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: 
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: ngo@example.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: ngo@example.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: Peak Restaurant
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User found: peak@example.com (ID: 13)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User found: peak@example.com (ID: 13)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngo@example.com
+User found: ngo@example.com (ID: 14)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User found: peak@example.com (ID: 13)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User found: peak@example.com (ID: 13)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peakrestaurant@peak.com
+User found: peakrestaurant@peak.com (ID: 12)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngo@example.com
+User found: ngo@example.com (ID: 14)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: peak@example.com
+User found: peak@example.com (ID: 13)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngo@example.com
+User found: ngo@example.com (ID: 14)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.edu
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: chennaingo@ngo.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srm.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srm.com
+User NOT found in database.
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: srmhostel@srmist.com
+User found: srmhostel@srmist.com (ID: 8)
+Password match: True
+--- Login attempt at 127.0.0.1 ---
+Email: ngochennai@ngo.com
+User found: ngochennai@ngo.com (ID: 10)
+Password match: True
